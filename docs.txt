@@ -1,0 +1,16 @@
+                    BuildTrack
+                        │
+                   Super Admin
+                        │
+          ┌─────────────┼─────────────┐
+          │             │             │
+      Company A     Company B     Company C
+          │             │             │
+    Company Admin  Company Admin  Company Admin
+          │
+          ├── Project Managers
+          ├── Site Engineers
+          ├── Accountants
+          ├── Store Managers
+          ├── Contractors
+          └── Management
